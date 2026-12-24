@@ -1,0 +1,6 @@
+<p align="center"><a href="README.md"><img src="images/en.svg" height="16" alt="English"></a> <a href="README.md">English</a> &nbsp;&nbsp; <a href="README.fr.md"><img src="images/fr.svg" height="16" alt="Français"></a> Français &nbsp;&nbsp; <a href="README.es.md"><img src="images/es.svg" height="16" alt="Español"></a> <a href="README.es.md">Español</a></p>
+
+<h3 align="center"><a href="https://sky0lab.github.io/Portfolio/">🌀 Clique ici, une nouvelle dimension t’attend</a></h3>
+<p align="center"><sub>(psst… c’est juste mon portfolio)</sub></p>
+
+<p><img src="images/1-fr.gif" width="100%" align="top" alt="Sky0Lab. La limite ? On la cherche encore. Moi, c’est Sky. J’apprends en faisant. Je monte. Je casse. Je comprends. Je répare. Je me forme à l’administration systèmes et réseaux. La sécurité me passionne. J’ai encore beaucoup à apprendre, mais je me donne à fond."><a href="https://github.com/Sky0Lab/SkyAI/blob/HOME/README.fr.md"><img src="images/2-fr.png" width="100%" align="top" alt="Ce qui m’empêche de dormir : SkyAI. Un assistant pour Windows. Il t’aide quand ton PC est lent, quand un document est trop long, ou quand tu ne sais pas comment faire. Il m’est utile. J’espère qu’il le sera pour toi aussi."></a></p>
